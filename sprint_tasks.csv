@@ -1,0 +1,9 @@
+Task_ID,Title,Category,Priority,Status,Estimated_Hours,Actual_Hours,Sprint
+TSK-101,Setup FastAPI Authentication,Backend,High,Done,6,5.5,Sprint 1
+TSK-102,Build Responsive Navbar,Frontend,Medium,Done,4,4.0,Sprint 1
+TSK-103,Write Unit Tests for Users,QA/Testing,High,Done,5,6.0,Sprint 1
+TSK-104,Optimize SQL Queries,Database,High,In Progress,8,5.0,Sprint 2
+TSK-105,Integrate Payment Webhook,Backend,High,In Progress,10,6.5,Sprint 2
+TSK-106,Fix Mobile Layout Bug,Frontend,Low,To Do,3,0.0,Sprint 2
+TSK-107,Update API Documentation,Docs,Medium,Done,2,1.5,Sprint 2
+TSK-108,Configure CI/CD Pipeline,DevOps,High,To Do,6,0.0,Sprint 2
